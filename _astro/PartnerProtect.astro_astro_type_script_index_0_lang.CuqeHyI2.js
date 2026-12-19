@@ -1,0 +1,1 @@
+import{n as e,t}from"./inview.CdJ5Xgsl.js";var n=document.querySelector(`[data-pprotect]`);if(n&&!e()){n.classList.add(`js`);let e=[...n.querySelectorAll(`.opt`)],r=0,i=0,a=()=>{e.forEach((e,t)=>e.classList.toggle(`sel`,t===r)),r=(r+1)%e.length};t(n,{threshold:.2,onVis:e=>{clearInterval(i),e&&(a(),i=window.setInterval(a,2600))}})}
