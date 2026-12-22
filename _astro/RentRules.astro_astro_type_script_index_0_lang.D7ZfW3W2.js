@@ -1,0 +1,1 @@
+import{t as e}from"./inview.DjY6anyv.js";var t=document.querySelector(`.rk`);t&&e(t,{threshold:.25});

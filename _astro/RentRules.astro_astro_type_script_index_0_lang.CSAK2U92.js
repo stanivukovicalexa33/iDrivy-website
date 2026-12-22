@@ -1,1 +1,0 @@
-import{t as e}from"./inview.CdJ5Xgsl.js";var t=document.querySelector(`.rk`);t&&e(t,{threshold:.25});

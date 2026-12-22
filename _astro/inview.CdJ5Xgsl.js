@@ -1,1 +1,0 @@
-function e(e,t={}){let n=new IntersectionObserver(n=>{for(let r of n)e.classList.toggle(`vis`,r.isIntersecting),t.onVis?.(r.isIntersecting),r.isIntersecting&&!e.classList.contains(`in`)&&(e.classList.add(`in`),t.onIn?.())},{threshold:t.threshold??.25});return n.observe(e),n}var t=()=>matchMedia(`(prefers-reduced-motion: reduce)`).matches;export{t as n,e as t};

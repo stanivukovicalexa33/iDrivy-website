@@ -1,0 +1,1 @@
+import{t as e}from"./inview.DjY6anyv.js";var t=document.querySelector(`.partners`);t&&e(t,{threshold:.3});

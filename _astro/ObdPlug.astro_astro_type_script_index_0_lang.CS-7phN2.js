@@ -1,1 +1,0 @@
-import{t as e}from"./inview.CdJ5Xgsl.js";document.querySelectorAll(`.ob.loop`).forEach(t=>e(t,{threshold:.3,onIn:()=>t.classList.add(`run`)}));

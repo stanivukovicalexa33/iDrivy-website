@@ -1,0 +1,1 @@
+import{r as e,t}from"./inview.DjY6anyv.js";var n=document.querySelector(`.sh`);if(n){let r=[...n.querySelectorAll(`.nt`)],i=0,a=0,o=e=>r.forEach((t,n)=>{t.classList.toggle(`old`,n!==e&&t.classList.contains(`on`)),t.classList.toggle(`on`,n===e)}),s=()=>{a=window.setTimeout(()=>{i=(i+1)%r.length,o(i),s()},3400)};t(n,{threshold:.15,onVis:t=>{clearTimeout(a),t&&!e()&&s()}})}
